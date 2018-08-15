@@ -33,19 +33,19 @@ Note! If the input YUV is framepacked stereo (top-bottom or left-right), the out
 
 Note: the input file need to have GOPs of a fixed length, e.g. 90 frames.<br/>
 The output consists of:
-`omafvi.mpd`
-`omafvi.mono.init.mp4`
-`omafvi.mono.1.mp4`
+* `omafvi.mpd`
+* `omafvi.mono.init.mp4`
+* `omafvi.mono.1.mp4`
 ...
-`omafvi.mono.N.mp4`
+* `omafvi.mono.N.mp4`
 
 where N is file duration divided by GOP duration, e.g. if the video file is 30 seconds long, has 30 fps framerate, and contains GOPs of 90 frames, the N == 10, i.e. 10 media segments get generated.
 
 Further, if the file.mp4 also contains audio, the following files get generated as well:
-`omafvi.audio.init`
-`omafvi.audio.1.mp4`
+* `omafvi.audio.init`
+* `omafvi.audio.1.mp4`
 ...
-`omafvi.audio.N.mp4` 
+* `omafvi.audio.N.mp4` 
 
 ### Convert mono YUV to OMAF viewport independent profile DASH stream
 
