@@ -14,8 +14,8 @@
 
 You need to first encode and package the raw sequence to traditional mp4 file in HEVC format.
 ffmpeg is one option to create mp4 files. You need to have ffmpeg built with a HEVC/H.265 encoder, e.g. libx265, see instructions here:
-https://trac.ffmpeg.org/wiki/Encode/H.265
-There are also other HEVC encoders available for ffmpeg, e.g. Kvazaar. The command line parameters have to be modified accordingly. And further, there are other compatible solutions than ffmpeg for doing to mp4 packaging, e.g. mp4box.
+https://trac.ffmpeg.org/wiki/Encode/H.265<br/>
+There are also other HEVC encoders available for ffmpeg, e.g. Kvazaar. The command line parameters have to be modified accordingly. And further, there are other compatible solutions than ffmpeg for doing the mp4 packaging, e.g. mp4box.
 
 In this example, we use uncompressed YUV input having a resolution of 3840 x 1920 pixels, and 30 fps framerate.
 
@@ -31,7 +31,7 @@ Note! If the input YUV is framepacked stereo (top-bottom or left-right), the out
 
 `omafvi.exe -i file.mp4 -o omafvi.mpd`
 
-Note: the input file need to have GOPs of a fixed length, e.g. 90 frames.
+Note: the input file need to have GOPs of a fixed length, e.g. 90 frames.<br/>
 The output consists of:
 `omafvi.mpd`
 `omafvi.mono.init.mp4`
