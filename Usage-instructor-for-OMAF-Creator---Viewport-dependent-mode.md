@@ -69,23 +69,19 @@ Then you need to give four input mp4 files that contain HEVC tiled bitstreams, e
 The input files are then specified in the following way (labels are only illustrative):
 	`"fg": {
 		"filename": "video6k_fg.mp4",
-		"quality": 1,		// 1...255 where 1 is the best; if not given, defaults to 1
-		"tilerows_use" : [1]
+		"quality": 1		// 1...255 where 1 is the best; if not given, defaults to 1
 	},
 	"bg": {
 		"filename": "video3k_bg.mp4",
-		"quality": 20,		// 1...255 where 1 is the best; if not given, defaults to 1
-		"tilerows_use" : [1]
+		"quality": 20		// 1...255 where 1 is the best; if not given, defaults to 1
 	},
 	"fg_polar": {
 		"filename": "video3k_fg_polar.mp4",
-		"quality": 10,		// 1...255 where 1 is the best; if not given, defaults to 1
-		"tilerows_use" : [0,2]
+		"quality": 10		// 1...255 where 1 is the best; if not given, defaults to 1
 	},
 	"bg_polar": {
 		"filename": "video1_5k_bg_polar.mp4",
-		"quality": 100,		// 1...255 where 1 is the best; if not given, defaults to 1
-		"tilerows_use" : [0,2]
+		"quality": 100		// 1...255 where 1 is the best; if not given, defaults to 1
 	}`
 
-The new feature here is the `"tilerows_use"` parameter, which in practice takes care of the cropping, explained in the Annex D.6.3.
+The cropping, explained in the Annex D.6.3, is preconfigured in the code and applied to the videos automatically. The video resolutions and tilecounts are used as keys to identify the streams, the labels are just used for output filenames.
