@@ -7,7 +7,7 @@ In all cases, a configuration json file is needed. A sample can be found in the 
 ### Encoding tiled HEVC bitstreams
 Pre-requisite for all the Viewport Dependent cases is that you have pre-encoded HEVC bitstreams with tiles enabled.
 
-There are two known publically available HEVC/H.265 encoders that can create tiled bitstreams: HM and Kvazaar.
+There are two known publically available HEVC/H.265 encoders that can create tiled bitstreams: HM and [Kvazaar](https://github.com/ultravideo/kvazaar).
 Kvazaar requires some patches on top of their latest release, so taking master source code dated 10-Oct-2018 or later and building it yourself is recommended.
 The relevant command line options are:
 <br/>`-i` if the input yuv has resolution in the name, e.g. video_3840x1920.yuv, otherwise `--input-res` is needed too
