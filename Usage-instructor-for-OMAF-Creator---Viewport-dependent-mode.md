@@ -8,6 +8,7 @@ In all cases, a configuration json file is needed. A sample can be found in the 
 Pre-requisite for all the Viewport Dependent cases is that you have pre-encoded HEVC bitstreams with tiles enabled.
 
 There are two known publically available HEVC/H.265 encoders that can create tiled bitstreams: HM and [Kvazaar](https://github.com/ultravideo/kvazaar).
+Instructions to use Kvazaar to generate video streams compatible with OMAF HEVC Viewport Dependent profile are provided here.
 Kvazaar requires some patches on top of their latest release, so taking master source code dated 10-Oct-2018 or later and building it yourself is recommended.
 The relevant command line options are:
 <br/>`-i` if the input yuv has resolution in the name, e.g. video_3840x1920.yuv, otherwise `--input-res` is needed too
@@ -19,10 +20,10 @@ The relevant command line options are:
 <br/>`--tiles WxH` for uniform tiles, or `--tiles-width-split --tiles-height-split` with parameters e.g. `uW` for horizontally uniform tile columns, and `H1,H2` for three non-uniform tile rows (the first row starts at 0).
 <br/>`--set-qp-in-cu`
 <br/>`--slices tiles`
+<br/>`--preset`
 <br/>`-o`
 
-There exists an ffmpeg build for Kvazaar too, but it is based on older Kvazaar library.
-The easiest way to get H.265 streams to mp4, which is the required input format for omafvd, is to use mp4box.
+Kvazaar outputs HEVC/H.265 bytestream. There exists an ffmpeg build for Kvazaar too, but it is based on older Kvazaar library. The easiest way to get H.265 streams to mp4, which is the required input format for omafvd, is to use [mp4box](https://gpac.wp.imt.fr/mp4box/).
 Simply call `mp4box -add video.265 -new video.mp4`. As mp4box has fps as 25 by default, the `-fps` parameter may be needed.
 
 ### Equal resolution subpicture bitstreams on multiple qualities (OMAF Annex D.4.2)
