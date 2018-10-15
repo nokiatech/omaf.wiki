@@ -35,8 +35,8 @@ The video.common section in the json should look like this:
 <br/>`     },`
 <br/>
 The `output_mode` is enumeration indicating the mode in which the streams are generated.
-Then you need to give two (or more) input mp4 files that contain HEVC tiled bitstreams, encoded with the same tiling scheme and other parameters, but have different quality setting (target bitrate or QP). 
-<br/>The input files need to be specified in the video-section. They are separated by label, which can be anything except `common`.
+<br/>Then you need to give two (or more) input mp4 files that contain HEVC tiled bitstreams, encoded with the same tiling scheme and other parameters, but have different quality setting (target bitrate or QP). 
+<br/>The input files need to be specified in the video-section. They are separated by label, which can be anything except `common`. The label will be visible in the segment file names.
 For example,
 <br/>`	  "fg": {`
 <br/>`        "filename": "video_fg.mp4",`
@@ -65,17 +65,17 @@ For example,
 <br/>`    }`
 <br/>Default values for the `segment_name` are probably OK for most cases, but make sure the `"output_name_base"` or `"filename"` is what you want.
 
-### Sub-picture bitrstreams with several resolutions for achieving 5K effective ERP resolution (OMAF Annex D.6.2/example 2)
+### Sub-picture bitstreams with several resolutions for achieving 5K effective ERP resolution (OMAF Annex D.6.2/example 2)
 The video.common section in the json should look like this:
 <br/>`     "common" : {`
 <br/>`         "projection" : "equirectangular",`
 <br/>`         "output_mode" : "5K"`
 <br/>`      },`
 <br/>`output_mode` is enumeration indicating the mode in which the streams are generated.
-Then you need to give two input mp4 files that contain HEVC tiled bitstreams, encoded with the same tiling scheme and other parameters, but having different resolutions. The higher quality stream need to have 5120x2560 resolution, and the other one 2560x1280. 
+<br/>Then you need to give two input mp4 files that contain HEVC tiled bitstreams, encoded with the same tiling scheme and other parameters, but having different resolutions. The higher quality stream need to have 5120x2560 resolution, and the other one 2560x1280. 
 The input files need to be specified in the video-section, in the same way as in the equal resolution case.
 
-### Sub-picture bitrstreams with several resolutions for achieving 6K effective ERP resolution (OMAF Annex D.6.3)
+### Sub-picture bitstreams with several resolutions for achieving 6K effective ERP resolution (OMAF Annex D.6.3)
 The video.common section in the json should look like this:
 <br/>`     "common" : {`
 <br/>`         "projection" : "equirectangular",`
@@ -104,4 +104,4 @@ The input files are then specified in the following way (labels are only illustr
 <br/>`       "quality": 100		// 1...255 where 1 is the best; if not given, defaul<br/>ts to 1`
 <br/>`    }`
 <br/>
-The cropping, explained in the Annex D.6.3, is preconfigured in the code and applied to the videos automatically. The video resolutions and tilecounts are used as keys to identify the streams, the labels are just used for output filenames.
+The cropping, explained in the Annex D.6.3, is preconfigured in the omafvd and applied to the videos automatically. The video resolutions and tilecounts are used as keys to identify the streams, the labels are just used for output filenames.
