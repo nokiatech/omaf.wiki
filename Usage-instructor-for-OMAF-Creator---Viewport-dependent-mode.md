@@ -28,7 +28,7 @@ Simply call `mp4box -add video.265 -new video.mp4`. As mp4box has fps as 25 by d
 
 ### Equal resolution subpicture bitstreams on multiple qualities (OMAF Annex D.4.2)
 
-The video.common section should look like this:
+The video.common section in the json should look like this:
 <br/>`     "common" : {`
 <br/>`         "projection" : "equirectangular",`
 <br/>`         "output_mode" : "MultiQ"`
@@ -66,7 +66,7 @@ For example,
 <br/>Default values for the `segment_name` are probably OK for most cases, but make sure the `"output_name_base"` or `"filename"` is what you want.
 
 ### Sub-picture bitrstreams with several resolutions for achieving 5K effective ERP resolution (OMAF Annex D.6.2/example 2)
-The video.common section should look like this:
+The video.common section in the json should look like this:
 <br/>`     "common" : {`
 <br/>`         "projection" : "equirectangular",`
 <br/>`         "output_mode" : "5K"`
@@ -76,7 +76,7 @@ Then you need to give two input mp4 files that contain HEVC tiled bitstreams, en
 The input files need to be specified in the video-section, in the same way as in the equal resolution case.
 
 ### Sub-picture bitrstreams with several resolutions for achieving 6K effective ERP resolution (OMAF Annex D.6.3)
-The video.common section should look like this:
+The video.common section in the json should look like this:
 <br/>`     "common" : {`
 <br/>`         "projection" : "equirectangular",`
 <br/>`         "output_mode" : "6K"`
