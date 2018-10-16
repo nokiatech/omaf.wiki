@@ -20,7 +20,7 @@ The input is a top-bottom 360 JPEG image.
 
 ## Image sequence mode
 
-The example is for mono. Stereo top-bottom or side-by-side would need additional tb: or lr: prefix to the input image parameter.
+The example is for mono. Stereo top-bottom or side-by-side would need additional tb: or lr: prefix to the input image parameter. Technically you can also mix mono and stereo images to the same sequence.
 
 1) Use a HEVC encoder, e.g. ffmpeg with X.265 or Kvazaar. 
 Repeat for all input images:
@@ -44,5 +44,3 @@ Loop through all the created tiles:
 
 3) Create OMAF Still image grid file with omafimage.exe (full resolution 13320x6660)
 <br/>`omafimage.exe --tiled 13320x6660,mono:image-tile- --output imagegrid360.heic`
-
-The example is for mono. Stereo top-bottom or side-by-side would need additional tb: or lr: prefix to the input image parameter.
