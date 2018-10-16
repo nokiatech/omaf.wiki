@@ -1,7 +1,7 @@
 
 ## Single image mode
 
-Assuming the input is a 360 JPEG image.
+Assuming the input is a mono 360 JPEG image.
 
 1) Use a HEVC encoder, e.g. ffmpeg with X.265 or Kvazaar. 
 <br/>`ffmpeg -i image360.jpg -c:v libx265 -crf 20 image360.265`
@@ -9,7 +9,18 @@ Assuming the input is a 360 JPEG image.
 2) Create OMAF Still image file with omafimage.exe
 <br/>`omafimage.exe --single image360.265 --output image360.heic`
 
+The input is a top-bottom 360 JPEG image.
+
+1) Use a HEVC encoder, e.g. ffmpeg with X.265 or Kvazaar. 
+<br/>`ffmpeg -i image360tb.jpg -c:v libx265 -crf 20 image360tb.265`
+
+2) Create OMAF Still image file with omafimage.exe
+<br/>`omafimage.exe --single tb:image360tb.265 --output image360tb.heic`
+
+
 ## Image sequence mode
+
+The example is for mono. Stereo top-bottom or side-by-side would need additional tb: or lr: prefix to the input image parameter.
 
 1) Use a HEVC encoder, e.g. ffmpeg with X.265 or Kvazaar. 
 Repeat for all input images:
@@ -33,3 +44,5 @@ Loop through all the created tiles:
 
 3) Create OMAF Still image grid file with omafimage.exe (full resolution 13320x6660)
 <br/>`omafimage.exe --tiled 13320x6660,mono:image-tile- --output imagegrid360.heic`
+
+The example is for mono. Stereo top-bottom or side-by-side would need additional tb: or lr: prefix to the input image parameter.
