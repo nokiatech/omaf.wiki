@@ -97,11 +97,11 @@ The input files are then specified in the following way (labels are only illustr
 <br/>`   },`
 <br/>`   "fg_polar": {`
 <br/>`       "filename": "video3k_fg_polar.mp4",`
-<br/>`       "quality": 10		// 1...255 where 1 is the best; if not given, defaul<br/>ts t<br/>o 1`
+<br/>`       "quality": 10		// 1...255 where 1 is the best; if not given, defaults to 1`
 <br/>`   },`
 <br/>`   "bg_po<br/>lar": {`
 <br/>`       "filename": "video1_5k_bg_polar.mp4",`
-<br/>`       "quality": 100		// 1...255 where 1 is the best; if not given, defaul<br/>ts to 1`
+<br/>`       "quality": 100		// 1...255 where 1 is the best; if not given, defaults to 1`
 <br/>`    }`
 <br/>
 The cropping, explained in the Annex D.6.3, is preconfigured in the omafvd and applied to the videos automatically. The video resolutions and tilecounts are used as keys to identify the streams, the labels are just used for output filenames.
