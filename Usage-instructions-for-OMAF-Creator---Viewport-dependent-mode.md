@@ -96,11 +96,11 @@ The input files are then specified in the following way (labels are only illustr
 <br/>`       "quality": 20		// 1...255 where 1 is the best; if not given, defaults to 1`
 <br/>`   },`
 <br/>`   "fg_polar": {`
-<br/>`       "filename": "video3k_fg_pola<br/>r.mp4",`
+<br/>`       "filename": "video3k_fg_polar.mp4",`
 <br/>`       "quality": 10		// 1...255 where 1 is the best; if not given, defaul<br/>ts t<br/>o 1`
 <br/>`   },`
 <br/>`   "bg_po<br/>lar": {`
-<br/>`       "filename": "video1_5k_bg_pola<br/>r.mp4",`
+<br/>`       "filename": "video1_5k_bg_polar.mp4",`
 <br/>`       "quality": 100		// 1...255 where 1 is the best; if not given, defaul<br/>ts to 1`
 <br/>`    }`
 <br/>
