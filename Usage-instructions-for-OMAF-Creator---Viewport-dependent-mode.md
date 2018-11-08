@@ -81,7 +81,7 @@ The video.common section in the json should look like this:
 <br/>`         "projection" : "equirectangular",`
 <br/>`         "output_mode" : "6K"`
 <br/>`     },`
-Then you need to give four input mp4 files that contain HEVC tiled bitstreams, encoded with two different tiling schemes and different resolutions, as explained in the OMAF spec Annex D.6.3. However, cropping should be left for the OMAF processing phase. So the following input files are needed:
+<br/>Then you need to give four input mp4 files that contain HEVC tiled bitstreams, encoded with two different tiling schemes and different resolutions, as explained in the OMAF spec Annex D.6.3. However, cropping should be left for the OMAF processing phase. So the following input files are needed:
 * 6144x3072, encoded with non-uniform 8x3 tiles (as illustrated in Figure D.8)
 * 3072x1536, encoded with non-uniform 8x3 tiles (as illustrated in Figure D.8)
 * 3072x1536, encoded with non-uniform 4x3 tiles (as illustrated in Figure D.8)
